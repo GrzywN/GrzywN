@@ -91,4 +91,4 @@ Seeking senior full-stack, frontend, or backend engineering roles—ideally comb
 
 ---
 
-💼 Currently @ Montrose Software & dsplce.co | 🌍 Based in Cracow, Poland | ⚡ Let's build something great together
+💼 Currently @ Montrose Software | 🌍 Based in Cracow, Poland | ⚡ Let's build something great together
