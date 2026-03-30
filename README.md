@@ -1,19 +1,20 @@
 # Hi there, I'm Karol Binkowski ⚡
 
-> Full-stack developer who delivers value through high innovation, strategic thinking, and technical quality
+> Software Engineer who delivers value through high innovation, strategic thinking, and technical quality
 
-I combine technical expertise with rapid learning and proactive problem-solving. Currently working with Python (Django) at Montrose Software, while exploring ML/AI systems through side projects (Flask + AWS).
+I combine technical expertise with rapid learning and proactive problem-solving. Currently working with React & React Native at Software Mansion, contributing to Open Source.
 
 ## 🔭 Current Focus
 
-- Building scalable systems with Python (Django, Flask) and modern architectures
-- Exploring ML/AI integrations and serverless patterns on AWS
+- Building cross-platform apps with React & React Native
+- Contributing to Open Source projects
 - Performance optimization and infrastructure cost reduction
 - Implementing clean architecture, DDD, and event-sourcing patterns
 
 ## 💼 Professional Experience
 
-- **Backend Developer** at Montrose Software (Python, Django, PHP)
+- **Software Engineer** at Software Mansion (React, React Native, Open Source)
+- **Software Developer** at Montrose Software (Python, Django, PHP)
 - **Frontend Developer** at dsplce.co (Vue.js, Component Libraries, Cloud Functions)
 - **Full-stack Developer** at ONX IT Software House (Laravel, Vue.js)
 - **Self-employed B2B Contractor** at Binitive (open to collaboration)
@@ -30,39 +31,47 @@ I combine technical expertise with rapid learning and proactive problem-solving.
 ## 🛠️ Technical Toolkit
 
 ### Frontend
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Nuxt.js](https://img.shields.io/badge/-Nuxt.js-00DC82?style=flat-square&logo=nuxt.js&logoColor=black)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
 
 ### Backend
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ### Database & Caching
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 ### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Vim](https://img.shields.io/badge/-Vim-019733?style=flat-square&logo=vim&logoColor=white)
 
 ### Architecture & Testing
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![REST](https://img.shields.io/badge/-REST_API-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Microservices](https://img.shields.io/badge/-Microservices-FF6C37?style=flat-square&logo=microservices&logoColor=white)
-![Pytest](https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Jest](https://img.shields.io/badge/-Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Microservices](https://img.shields.io/badge/-Microservices-FF6C37?style=flat-square&logo=microservices&logoColor=white)
+![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Pytest](https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![REST](https://img.shields.io/badge/-REST_API-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 ## 🎓 Certifications
 
@@ -77,18 +86,18 @@ Team feedback: *"Sets the bar high and inspires the team"*
 
 > "Understanding how something works is more valuable than knowing that it works." - Aditya Y. Bhargava
 
-## 🚀 What's Next
+<!-- ## 🚀 What's Next
 
 Seeking senior full-stack, frontend, or backend engineering roles—ideally combining React (frontend) with Python or TypeScript (backend). Particularly interested in product companies building data-driven or AI-enhanced systems.
 
-**Open to:** Remote-first positions | International opportunities | B2B contracts
+**Open to:** Remote-first positions | International opportunities | B2B contracts -->
 
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/grzywn)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:karolbinkowski3@proton.me)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=react&logoColor=white)](https://karolbinkowski.me)
+<!-- [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=react&logoColor=white)](https://karolbinkowski.me) -->
 
 ---
 
-💼 Currently @ Montrose Software | 🌍 Based in Cracow, Poland | ⚡ Let's build something great together
+💼 Currently @ Software Mansion | 🌍 Based in Cracow, Poland | ⚡ Let's build something great together
